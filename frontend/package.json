@@ -28,7 +28,7 @@
     "framer-motion": "^12.23.25",
     "highlight.js": "^11.11.1",
     "lucide-react": "^0.555.0",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.4.0",
     "markdown-it-anchor": "^9.2.0",
     "markdown-it-multimd-table": "^4.2.3",
     "markdown-it-task-lists": "^2.1.1",
